@@ -1,1 +1,1 @@
-# Projeto-Final-GitVersao atual: 0.1.0
+# Projeto-Final-GitVersao atual: 1.0.0-beta
